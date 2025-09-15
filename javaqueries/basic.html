@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Click Button with jQuery</title>
+  <!-- Include jQuery CDN -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+
+  <button id="myButton">Click Me!</button>
+  <h1 id="myHeader">Hello, World!</h1>
+
+  <script>
+    // jQuery to handle button click
+    $(document).ready(function(){
+      $('#myButton').click(function(){
+        $('#myHeader').text('Button Clicked!');
+        alert('Button was clicked!');
+      });
+    });
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html> 
+<head>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<title>jQuery Example</title>
+</html>
+</head>
+<body>
+  <h2>Hello jQuery</h2>
+  <h3>just for timepass</h3>
+  <button id="btn">Click Me</button>
+    <div class="temp">
+        <p>this is a different division
+            on which we are using the class tags using jquery
+        </p>
+    </div>
+    <input type="text" id="myInput">
+<p id="output">Hi this text</p>
+<ul id="list">
+  <li>Item 1</li>
+</ul>
+<button id="add">Add Item</button>
+<button id="addf">Add Ite first</button>
+<button id="remove">Remove Last</button>
+    <script>
+       $(document).ready(function(){
+      $("#add").click(function(){
+        let task = $("#myInput").val();
+        if(task){
+        $("#list").append("<li> + task + </li>");
+        $("#myInput").val("");
+        }
+      });
+});
